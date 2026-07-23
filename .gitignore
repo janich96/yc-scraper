@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Compiled output
+dist/
+
+# Environment variables (NEVER commit secrets)
+.env
+
+# Output files from the scraper
+*.md
+!README.md
+
+# Debug / temporary files
+*.html
+dump.js
+!run.ps1
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db

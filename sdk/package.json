@@ -1,0 +1,8 @@
+{
+    "name": "@nodemaven/sdk",
+    "version": "1.0.0",
+    "main": "index.js",
+    "types": "index.d.ts",
+    "description": "Custom NodeMaven Client SDK",
+    "dependencies": {}
+}
